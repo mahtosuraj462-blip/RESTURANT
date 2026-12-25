@@ -1,0 +1,6 @@
+{
+  "name": "Big Restaurant – Fine Dining, Dhanbad",
+  "description": "Big Restaurant is a fine-dining destination in Dhanbad. Crafted header section with semantic navigation, accessible mobile menu, and refined gold-and-charcoal typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
